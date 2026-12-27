@@ -1,0 +1,17 @@
+/storage/
+/public/uploads/*
+!/public/uploads/.htaccess
+/config/*.local.php
+.env
+.env.*
+*.log
+*.key
+*.pem
+*.pfx
+*.bak
+*.zip
+*.tar.gz
+/.idea/
+/.vscode/
+.DS_Store
+Thumbs.db
